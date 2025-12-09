@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: black;
+  color: white;
+}
+@keyframes fadeSlide {
+  0% { opacity: 0; transform: translateX(20px) scale(0.95); }
+  100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes zoomIn {
+  0% { transform: scale(0.85); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-fadeSlide {
+  animation: fadeSlide 0.7s ease-out;
+}
+
+.animate-zoomIn {
+  animation: zoomIn 0.45s ease-out;
+}
